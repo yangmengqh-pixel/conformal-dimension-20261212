@@ -2,6 +2,12 @@
 
 This project contains the Lean formalization of **Theorem 1.1** for local use. For the standard planar Sierpiński carpet it proves that the ordinary and Ahlfors regular conformal dimensions agree and lie strictly between 1 and 2. For each fixed quasisymmetry control it gives a positive Hausdorff dimension gap uniform over all metrics with that control. Neither conformal dimension is attained. [12 December 2026 manuscript](paper.pdf)
 
+
+
+**Declaration of AI use.** This manuscript was generated entirely by AI (ChatGPT using GPT-5.6, GPT-6, GPT-6.2, and GPT-6.3 Astra). The prompter made no contribution to the mathematical ideas, arguments, or exposition presented herein and claims neither originality nor credit for any part of this work.
+
+
+
 The reference is the original 23-page PDF. Its SHA-256 is `1d6139eb4048712123c34eac01f0b6b4a489e4e282ec2e9bf5cfca5c1fa88cb4`. [Reference PDF](paper.pdf)
 
 ## Install Git and Elan
